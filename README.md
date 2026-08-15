@@ -54,3 +54,10 @@ simple-calculator-python/
 - Save history permanently to a file(CSV/JSON), it useful in between sessions
 - Add a graphical interface(Tkinter)
 - Add more advanced operations(sqrt root, trigonometry)
+
+## Author
+**Isha Dogra**
+
+GitHub: https://github.com/ishadogra7
+
+LinkedIn :www.linkedin.com/in/isha-dogra-680375291
