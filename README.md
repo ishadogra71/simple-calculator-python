@@ -58,6 +58,6 @@ simple-calculator-python/
 ## Author
 **Isha Dogra**
 
-GitHub: https://github.com/ishadogra7
+GitHub: https://github.com/ishadogra71
 
 LinkedIn :www.linkedin.com/in/isha-dogra-680375291
